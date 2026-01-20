@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anna Vasileva — аналитика & дизайн</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- Иконка стрелки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <nav class="nav">
+            <a href="#about">обо мне</a>
+            <a href="#projects">проекты</a>
+            <a href="#contacts">контакты</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="about">
+    <div class="container hero-grid">
+
+        <div class="hero-left">
+            <h1 class="name">anna vasileva</h1>
+            <p class="subtitle">аналитика & дизайн</p>
+
+            <div class="photo-block">
+                <img src="img/photo.png" class="photo" alt="Фото Анны Васильевой" id="profile-photo">
+                <span class="tag">@peoeprp</span>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="info-block">
+                <h3>Образование:</h3>
+                <ul id="education-list">
+                    <li>«Информатика в дизайне (UX/UI)» — НИУ ВШЭ, 2020-2024</li>
+                    <li>Дополнительное образование в бизнес-аналитике — SkillFactory, 2023</li>
+                    <li>Курс «Advanced UX Research» — Coursera, 2024</li>
+                </ul>
+            </div>
+
+            <div class="info-block">
+                <h3>Сильные стороны:</h3>
+                <ul id="strengths-list">
+                    <li>Работа на стыке дизайна и аналитики</li>
+                    <li>Понимание бизнес-процессов, умение превращать требования в удобные продукты</li>
+                    <li>Анализ пользовательского поведения и метрик</li>
+                    <li>Создание дизайн-систем и гайдлайнов</li>
+                </ul>
+            </div>
+
+            <div class="info-block">
+                <h3>Навыки в soft skills:</h3>
+                <ul id="softskills-list">
+                    <li>Коммуникация и презентация идей</li>
+                    <li>Работа в команде и межфункциональное взаимодействие</li>
+                    <li>Системное мышление и решение проблем</li>
+                    <li>Тайм-менеджмент и работа в Agile/Scrum</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="skills">
+    <div class="container">
+        <h2 class="section-title">навыки</h2>
+
+        <div class="skills-grid">
+            <div class="skills-header">
+                <p class="handwrite" id="skills-title">ui/ux</p>
+                <button class="toggle-btn" id="toggle-skills" aria-label="Переключить навыки">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="skills-box" id="skills-box">
+                <!-- UI/UX навыки (по умолчанию) -->
+                <div class="skills-content active" id="uiux-skills">
+                    Пользовательские сценарии<br>
+                    Прототипирование<br>
+                    Юзабилити-тестирование<br>
+                    Визуальный дизайн<br>
+                    Гайдлайны<br>
+                    Адаптивность
+                </div>
+                
+                <!-- Аналитика навыки -->
+                <div class="skills-content" id="analytics-skills">
+                    Анализ данных<br>
+                    Построение дашбордов<br>
+                    SQL и базы данных<br>
+                    A/B тестирование<br>
+                    Метрики и KPI<br>
+                    Бизнес-анализ
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <div class="container">
+        <h2 class="section-title">проекты</h2>
+
+        <div class="projects-grid">
+            <!-- Проект 1 -->
+            <div class="project-card" data-modal="modal1">
+                <img src="img/project1.png" alt="Проект 1: Дизайн мобильного приложения">
+                <div class="project-overlay">
+                    <span>Подробнее</span>
+                </div>
+            </div>
+
+            <!-- Проект 2 -->
+            <div class="project-card" data-modal="modal2">
+                <img src="img/project2.png" alt="Проект 2: Веб-платформа">
+                <div class="project-overlay">
+                    <span>Подробнее</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============================
+   МОДАЛЬНЫЕ ОКНА ПРОЕКТОВ
+============================= -->
+
+<!-- Модальное окно для проекта 1 -->
+<div class="modal" id="modal1">
+    <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-grid">
+            <div class="modal-image">
+                <img src="img/project1.png" alt="Проект 1: Дизайн мобильного приложения">
+            </div>
+            <div class="modal-info">
+                <h3 class="modal-title">Дизайн мобильного приложения для фитнеса</h3>
+                <div class="modal-description">
+                    <p><strong>Задача:</strong> Разработать удобное мобильное приложение для трекинга тренировок и питания с персонализированными рекомендациями.</p>
+                    
+                    <p><strong>Моя роль:</strong> UX/UI дизайнер, исследователь</p>
+                    
+                    <p><strong>Процесс работы:</strong></p>
+                    <ul>
+                        <li>Проведение пользовательских интервью и создание персон</li>
+                        <li>Разработка пользовательских сценариев и CJM</li>
+                        <li>Создание прототипов низкой и высокой детализации</li>
+                        <li>Проведение юзабилити-тестирования с 15 пользователями</li>
+                        <li>Разработка дизайн-системы и гайдлайнов</li>
+                    </ul>
+                    
+                    <p><strong>Результаты:</strong></p>
+                    <ul>
+                        <li>Увеличение конверсии на 35%</li>
+                        <li>Снижение времени выполнения основных задач на 40%</li>
+                        <li>Положительные отзывы от тестовой группы</li>
+                    </ul>
+                    
+                    <p><strong>Технологии:</strong> Figma, Adobe XD, Miro, Hotjar</p>
+                    
+                    <p><strong>Длительность:</strong> 3 месяца</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно для проекта 2 -->
+<div class="modal" id="modal2">
+    <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <div class="modal-grid">
+            <div class="modal-image">
+                <img src="img/project2.png" alt="Проект 2: Веб-платформа">
+            </div>
+            <div class="modal-info">
+                <h3 class="modal-title">Веб-платформа для управления проектами</h3>
+                <div class="modal-description">
+                    <p><strong>Задача:</strong> Создать комплексную веб-платформу для управления проектами в IT-компании с интеграцией аналитики и отчетности.</p>
+                    
+                    <p><strong>Моя роль:</strong> Бизнес-аналитик, UX-дизайнер</p>
+                    
+                    <p><strong>Процесс работы:</strong></p>
+                    <ul>
+                        <li>Анализ бизнес-процессов и требований заказчика</li>
+                        <li>Разработка технического задания и пользовательских историй</li>
+                        <li>Создание информационной архитектуры и прототипов</li>
+                        <li>Анализ метрик и создание дашбордов</li>
+                        <li>Тестирование и подготовка документации</li>
+                    </ul>
+                    
+                    <p><strong>Результаты:</strong></p>
+                    <ul>
+                        <li>Автоматизация 70% рутинных процессов</li>
+                        <li>Увеличение прозрачности проектов на 50%</li>
+                        <li>Сокращение времени на составление отчетов на 60%</li>
+                    </ul>
+                    
+                    <p><strong>Технологии:</strong> SQL, Tableau, Jira, Confluence, Figma</p>
+                    
+                    <p><strong>Длительность:</strong> 4 месяца</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================
+   FOOTER
+============================= -->
+<footer class="footer" id="contacts">
+    <div class="container footer-grid">
+        <p>tg: <a href="https://t.me/peoeprp" target="_blank">@peoeprp</a></p>
+        <p class="credits">Разработка с помощью ChatGPT. Разработка заняла 45 минут.</p>
+    </div>
+</footer>
+
+<script>
+    // Анимация появления пунктов списка друг за другом
+    document.addEventListener('DOMContentLoaded', function() {
+        const lists = [
+            document.querySelectorAll('#education-list li'),
+            document.querySelectorAll('#strengths-list li'),
+            document.querySelectorAll('#softskills-list li')
+        ];
+        
+        let delay = 0;
+        
+        lists.forEach(list => {
+            list.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                
+                setTimeout(() => {
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateY(0)';
+                }, delay);
+                
+                delay += 150; // Задержка между каждым пунктом
+            });
+            
+            // Небольшая пауза между разными списками
+            delay += 300;
+        });
+        
+        // Эффект увеличения фото при наведении
+        const profilePhoto = document.getElementById('profile-photo');
+        
+        profilePhoto.addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.05)';
+            this.style.transition = 'transform 0.3s ease';
+        });
+        
+        profilePhoto.addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1)';
+        });
+        
+        // Переключение между UI/UX и аналитикой
+        const toggleBtn = document.getElementById('toggle-skills');
+        const skillsTitle = document.getElementById('skills-title');
+        const uiuxSkills = document.getElementById('uiux-skills');
+        const analyticsSkills = document.getElementById('analytics-skills');
+        const arrowIcon = toggleBtn.querySelector('i');
+        
+        let isUxMode = true;
+        
+        toggleBtn.addEventListener('click', function() {
+            if (isUxMode) {
+                // Переключаем на аналитику
+                skillsTitle.textContent = 'analytics';
+                uiuxSkills.classList.remove('active');
+                analyticsSkills.classList.add('active');
+                arrowIcon.style.transform = 'rotate(180deg)';
+            } else {
+                // Переключаем на UI/UX
+                skillsTitle.textContent = 'ui/ux';
+                analyticsSkills.classList.remove('active');
+                uiuxSkills.classList.add('active');
+                arrowIcon.style.transform = 'rotate(0deg)';
+            }
+            
+            isUxMode = !isUxMode;
+        });
+        
+        // Анимация кнопки при наведении
+        toggleBtn.addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.1)';
+        });
+        
+        toggleBtn.addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1)';
+        });
+        
+        // Модальные окна для проектов
+        const projectCards = document.querySelectorAll('.project-card');
+        const modals = document.querySelectorAll('.modal');
+        const closeButtons = document.querySelectorAll('.modal-close');
+        
+        // Открытие модального окна при клике на проект
+        projectCards.forEach(card => {
+            card.addEventListener('click', function() {
+                const modalId = this.getAttribute('data-modal');
+                const modal = document.getElementById(modalId);
+                
+                if (modal) {
+                    modal.style.display = 'flex';
+                    document.body.style.overflow = 'hidden'; // Блокируем скролл
+                }
+            });
+        });
+        
+        // Закрытие модального окна при клике на кнопку закрытия
+        closeButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const modal = this.closest('.modal');
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto'; // Возвращаем скролл
+            });
+        });
+        
+        // Закрытие модального окна при клике вне контента
+        modals.forEach(modal => {
+            modal.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        });
+        
+        // Закрытие модального окна при нажатии Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                modals.forEach(modal => {
+                    if (modal.style.display === 'flex') {
+                        modal.style.display = 'none';
+                        document.body.style.overflow = 'auto';
+                    }
+                });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
